@@ -15,5 +15,3 @@
 |13. Message |Standard　半音下げ -> D#G#C#F#A#D#|
 |14. ナユタ feat. William Ackerman |CGDGBD 　半音上げ -> C#G#D#G#CD#|
 
-
-A,A#,B,C,C#,D,D#,E,F,F#,G,G#
